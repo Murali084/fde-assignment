@@ -1,0 +1,6 @@
+fastapi>=0.115,<1
+uvicorn
+pydantic>=2,<3
+email-validator
+pytest
+httpx
